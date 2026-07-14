@@ -141,6 +141,11 @@ Interactive docs (Swagger UI): `http://127.0.0.1:8000/docs`
 
 > Sender is deducted `amount + 1% fee`. Receiver gets exactly `amount`.
 
+**Error — zero or negative amount `400`:**
+```json
+{ "error": "ERR_INVALID_AMOUNT" }
+```
+
 **Error — insufficient funds `400`:**
 ```json
 { "error": "ERR_INSUFFICIENT_FUNDS" }
@@ -181,5 +186,6 @@ Interactive docs (Swagger UI): `http://127.0.0.1:8000/docs`
 | `ERR_INVALID_EMAIL` | Email missing `@`, or no `.` after `@` |
 | `ERR_DUPLICATE_USER` | User ID already registered |
 | `ERR_DEPOSIT_LIMIT` | Deposit amount outside $5.00 – $5,000.00 |
+| `ERR_INVALID_AMOUNT` | Transfer amount is zero or negative |
 | `ERR_INSUFFICIENT_FUNDS` | Sender balance < transfer amount + 1% fee |
 | `ERR_USER_NOT_FOUND` | Provided user ID does not exist |
