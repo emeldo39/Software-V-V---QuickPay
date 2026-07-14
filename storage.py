@@ -17,3 +17,8 @@ def user_exists(user_id: str) -> bool:
 
 def update_balance(user_id: str, new_balance: float) -> None:
     _users[user_id].balance = new_balance
+
+
+def clear_all() -> None:
+    """Reset the store — used by the test suite to isolate each test."""
+    _users.clear()
